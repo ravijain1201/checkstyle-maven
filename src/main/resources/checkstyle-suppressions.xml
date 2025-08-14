@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<!DOCTYPE suppressions PUBLIC
+    "-//Checkstyle//DTD SuppressionFilter Configuration 1.2//EN"
+    "https://checkstyle.org/dtds/suppressions_1_2.dtd">
+
+<suppressions>
+    <!-- Suppress unused imports check for test files -->
+    <suppress checks="UnusedImports" files=".*Test\.java"/>
+    
+    <!-- Suppress indentation check for generated files -->
+    <suppress checks="Indentation" files=".*Generated\.java"/>
+    
+    <!-- Example: Suppress all checks for specific package -->
+    <!-- <suppress checks=".*" files="com/example/legacy/.*"/> -->
+</suppressions>
