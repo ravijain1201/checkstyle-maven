@@ -63,6 +63,11 @@ This configuration implements Google Java Style Guide standards including:
 - **Common coding issues** - Empty statements, equals/hashCode, boolean simplification
 - **Class design** - Visibility modifiers, utility class constructors
 - **File structure** - Maximum file/method lengths, parameter limits
+- **Final variables** - Enforce final for local variables and parameters when not modified
+- **String handling** - Detect string literal equality issues
+- **Complexity control** - Cyclomatic complexity, nested depth limits
+- **Code organization** - One statement per line, declaration order
+- **Best practices** - Missing @Override, unnecessary parentheses, parameter assignment
 
 ## Checkstyle Version
 
