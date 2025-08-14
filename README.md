@@ -53,8 +53,16 @@ To use custom suppressions, create `checkstyle-suppressions.xml` in your project
 
 ## Current Rules
 
-1. **UnusedImports** - Detects unused import statements
-2. **EmptyLineSeparator** - Checks for unnecessary blank lines
+This configuration implements Google Java Style Guide standards including:
+
+- **Naming conventions** - Package, class, method, variable naming
+- **Import organization** - Proper import ordering and no star imports
+- **Code formatting** - 100 character line limit, 2-space indentation
+- **Whitespace** - Consistent spacing around operators and keywords
+- **Block structure** - Proper brace placement and required braces
+- **Common coding issues** - Empty statements, equals/hashCode, boolean simplification
+- **Class design** - Visibility modifiers, utility class constructors
+- **File structure** - Maximum file/method lengths, parameter limits
 
 ## Checkstyle Version
 
